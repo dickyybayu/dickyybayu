@@ -31,12 +31,10 @@
 </div>
 
 <br/>
-<hr/>
 
 
 
 <br/>
-<hr/>
 
 <!-- TECH STACK -->
 <h3 align="center">⚙️ Tech Stack</h3>
